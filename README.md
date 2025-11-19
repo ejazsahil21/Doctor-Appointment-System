@@ -1,3 +1,2 @@
-# Java+Sql_Doctor-Appointment-System
-This project uses JAVA and SQL
-This project is related to Hospital management system where we can take appointments from doctor etc.
+# Doctor_Appointment_Management_System
+The Doctor Appointment System is a simple Java and SQL-based application designed to make booking medical appointments easier and faster. It allows patients to register, view available doctors, check time slots, and book appointments without any manual process. The backend uses SQL to store all data like patient details, doctor information, and appointment schedules, while Java handles the logic, validation, and communication with the database through JDBC. The system also includes admin features to manage doctors, view all bookings, and update schedules. Overall, it improves accuracy, avoids double bookings, and provides a smooth and efficient way to manage doctor appointments digitally.
